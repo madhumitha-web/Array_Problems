@@ -1,0 +1,5 @@
+package module_3_array;
+
+public interface JavaApplication11 {
+
+}
